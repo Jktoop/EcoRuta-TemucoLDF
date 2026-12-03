@@ -21,7 +21,7 @@
   color: #fff;
   background:
     linear-gradient(120deg, rgba(25, 57, 29, 0.96), rgba(47, 93, 43, 0.87)),
-    url("../img/bosquepehuen.jpeg") center / cover;
+    url("../img/rutas/bosquepehuen.jpeg") center / cover;
 }
 
 .hero-copy {
