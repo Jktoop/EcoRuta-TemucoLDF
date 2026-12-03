@@ -169,3 +169,64 @@
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
+
+/* ---------- Filtros del catálogo: dificultad, precio, transporte y orden ---------- */
+.filtros-extra {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 12px 16px;
+  margin-top: 14px;
+}
+
+.campo-filtro {
+  display: grid;
+  gap: 4px;
+}
+
+.campo-filtro label {
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.campo-filtro select {
+  padding: 7px 10px;
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+  background: var(--superficie);
+  color: var(--texto);
+  font: inherit;
+  font-size: 13px;
+}
+
+.casilla-filtro {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding-bottom: 7px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.casilla-filtro input {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--verde);
+}
+
+.limpiar-filtros {
+  margin-bottom: 4px;
+  padding: 6px 14px;
+  border: 1.5px solid var(--verde);
+  border-radius: 999px;
+  background: var(--superficie);
+  color: var(--verde);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.resumen-filtros {
+  margin-top: 12px;
+  color: var(--texto-secundario);
+  font-size: 12px;
+}
