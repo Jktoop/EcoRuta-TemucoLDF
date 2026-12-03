@@ -31,6 +31,7 @@ cd app
 npm install
  
 # Ejecutar en modo desarrollo
+npm run api
 npm run dev
 ```
  
