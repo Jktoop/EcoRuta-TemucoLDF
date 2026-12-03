@@ -6,7 +6,22 @@
       "categoria": "trekking",
       "imagen": "img/rutas/parqueconguillio.jpg",
       "alt": "Paisaje del Parque Nacional Conguillío",
-      "descripcion": "Recorre bosques de araucarias milenarias, lagunas y senderos con vistas al volcán Llaima."
+      "descripcion": "Recorre bosques de araucarias milenarias, lagunas y senderos con vistas al volcán Llaima.",
+      "distanciaKm": 12,
+      "dificultad": "media",
+      "accesible": false,
+      "duracionHoras": 5,
+      "precioClp": 5000,
+      "transporte": [
+        {
+          "medio": "bus",
+          "detalle": "Bus desde el terminal de Temuco hasta Curacautín o Melipeuco. El último tramo hasta el parque requiere traslado."
+        },
+        {
+          "medio": "auto",
+          "detalle": "Aprox. 2 horas desde Temuco. Camino de ripio en el último sector."
+        }
+      ]
     },
     {
       "id": 2,
@@ -14,7 +29,22 @@
       "categoria": "aventura",
       "imagen": "img/rutas/volcanvillarrica.jpg",
       "alt": "Volcán Villarrica",
-      "descripcion": "Un paisaje volcánico emblemático, con alternativas para admirar la montaña y su entorno."
+      "descripcion": "Un paisaje volcánico emblemático, con alternativas para admirar la montaña y su entorno.",
+      "distanciaKm": 8,
+      "dificultad": "alta",
+      "accesible": false,
+      "duracionHoras": 8,
+      "precioClp": 85000,
+      "transporte": [
+        {
+          "medio": "bus",
+          "detalle": "Bus Temuco - Pucón (aprox. 2 horas). Desde Pucón, las agencias de excursión ofrecen traslado."
+        },
+        {
+          "medio": "auto",
+          "detalle": "Aprox. 2 horas hasta Pucón y 30 minutos más hasta la base del volcán."
+        }
+      ]
     },
     {
       "id": 3,
@@ -22,7 +52,25 @@
       "categoria": "cultural",
       "imagen": "img/rutas/museo.jpg",
       "alt": "Museo Regional de La Araucanía",
-      "descripcion": "Conoce la historia y el patrimonio cultural de la región en una visita por Temuco."
+      "descripcion": "Conoce la historia y el patrimonio cultural de la región en una visita por Temuco.",
+      "dificultad": "baja",
+      "accesible": true,
+      "duracionHoras": 1.5,
+      "precioClp": 0,
+      "transporte": [
+        {
+          "medio": "a pie",
+          "detalle": "Se llega caminando desde el centro de Temuco."
+        },
+        {
+          "medio": "colectivo",
+          "detalle": "Micros y colectivos urbanos pasan cerca del museo."
+        },
+        {
+          "medio": "bicicleta",
+          "detalle": "Ruta urbana corta desde el centro."
+        }
+      ]
     },
     {
       "id": 4,
@@ -30,7 +78,25 @@
       "categoria": "gastronomia",
       "imagen": "img/rutas/mercado.jpeg",
       "alt": "Mercado Municipal de Temuco",
-      "descripcion": "Un punto de encuentro para descubrir productos, cocina y vida local."
+      "descripcion": "Un punto de encuentro para descubrir productos, cocina y vida local.",
+      "dificultad": "baja",
+      "accesible": true,
+      "duracionHoras": 1.5,
+      "precioClp": 0,
+      "transporte": [
+        {
+          "medio": "a pie",
+          "detalle": "Está en pleno centro de Temuco."
+        },
+        {
+          "medio": "bus",
+          "detalle": "Casi todas las micros urbanas pasan por el centro."
+        },
+        {
+          "medio": "colectivo",
+          "detalle": "Colectivos desde distintos sectores de la ciudad."
+        }
+      ]
     },
     {
       "id": 5,
@@ -38,7 +104,22 @@
       "categoria": "naturaleza",
       "imagen": "img/rutas/lagovillarrica.jpg",
       "alt": "Lago Villarrica",
-      "descripcion": "Disfruta del paisaje lacustre y de las vistas abiertas hacia el volcán Villarrica."
+      "descripcion": "Disfruta del paisaje lacustre y de las vistas abiertas hacia el volcán Villarrica.",
+      "distanciaKm": 6,
+      "dificultad": "baja",
+      "accesible": true,
+      "duracionHoras": 2,
+      "precioClp": 0,
+      "transporte": [
+        {
+          "medio": "bus",
+          "detalle": "Bus Temuco - Villarrica (aprox. 1 hora 30 minutos). La costanera se recorre a pie."
+        },
+        {
+          "medio": "auto",
+          "detalle": "Aprox. 1 hora 15 minutos desde Temuco por la ruta 5."
+        }
+      ]
     },
     {
       "id": 6,
@@ -46,7 +127,26 @@
       "categoria": "parque",
       "imagen": "img/rutas/islacautin.jpg",
       "alt": "Parque Isla Cautín",
-      "descripcion": "Un espacio verde junto al río para caminar, descansar y disfrutar al aire libre."
+      "descripcion": "Un espacio verde junto al río para caminar, descansar y disfrutar al aire libre.",
+      "distanciaKm": 3,
+      "dificultad": "baja",
+      "accesible": true,
+      "duracionHoras": 1.5,
+      "precioClp": 0,
+      "transporte": [
+        {
+          "medio": "a pie",
+          "detalle": "Se puede llegar caminando desde el centro."
+        },
+        {
+          "medio": "bicicleta",
+          "detalle": "Hay ciclovías cercanas al río."
+        },
+        {
+          "medio": "colectivo",
+          "detalle": "Micros y colectivos urbanos llegan cerca del parque."
+        }
+      ]
     },
     {
       "id": 7,
@@ -54,7 +154,18 @@
       "categoria": "naturaleza",
       "imagen": "img/rutas/bosquepehuen.jpeg",
       "alt": "Bosque Pehuén",
-      "descripcion": "Adéntrate en un entorno de bosque nativo y conoce de cerca el paisaje del pehuén."
+      "descripcion": "Adéntrate en un entorno de bosque nativo y conoce de cerca el paisaje del pehuén.",
+      "distanciaKm": 5,
+      "dificultad": "media",
+      "accesible": false,
+      "duracionHoras": 3,
+      "precioClp": 3000,
+      "transporte": [
+        {
+          "medio": "auto",
+          "detalle": "Es la única forma práctica de llegar. Revisa el estado del camino antes de salir."
+        }
+      ]
     },
     {
       "id": 8,
@@ -62,7 +173,26 @@
       "categoria": "trekking",
       "imagen": "img/rutas/mirador.jpg",
       "alt": "Mirador del cerro Ñielol",
-      "descripcion": "Camina entre vegetación nativa y contempla Temuco desde uno de sus miradores."
+      "descripcion": "Camina entre vegetación nativa y contempla Temuco desde uno de sus miradores.",
+      "distanciaKm": 3.5,
+      "dificultad": "baja",
+      "accesible": false,
+      "duracionHoras": 2,
+      "precioClp": 2000,
+      "transporte": [
+        {
+          "medio": "a pie",
+          "detalle": "Se llega caminando desde el centro de Temuco."
+        },
+        {
+          "medio": "colectivo",
+          "detalle": "Micros y colectivos urbanos llegan hasta cerca de la entrada."
+        },
+        {
+          "medio": "auto",
+          "detalle": "Hay estacionamiento en la entrada del parque."
+        }
+      ]
     }
   ],
   "emprendimientos": [
@@ -71,21 +201,27 @@
       "nombre": "Artesanía de La Araucanía",
       "tipo": "artesania",
       "descripcion": "Descubre piezas y tejidos elaborados por emprendedores de la región.",
-      "icono": "🧺"
+      "icono": "🧺",
+      "ubicacion": "Temuco",
+      "contacto": "@artesania.araucania"
     },
     {
       "id": 2,
       "nombre": "Sabores de La Araucanía",
       "tipo": "gastronomia",
       "descripcion": "Conoce productos y preparaciones de pequeños negocios locales.",
-      "icono": "🍯"
+      "icono": "🍯",
+      "ubicacion": "Temuco",
+      "contacto": "@sabores.araucania"
     },
     {
       "id": 3,
       "nombre": "Experiencias guiadas",
       "tipo": "experiencias",
       "descripcion": "Encuentra propuestas de emprendedores para recorrer la naturaleza con cuidado.",
-      "icono": "🚲"
+      "icono": "🚲",
+      "ubicacion": "Pucón",
+      "contacto": "+56 9 1234 5678"
     }
   ],
   "resenas": [
