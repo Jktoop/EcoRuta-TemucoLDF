@@ -1,0 +1,27 @@
+.precio {
+  background: var(--superficie);
+  border: 1px solid var(--borde);
+  border-left: 4px solid var(--dorado);
+  border-radius: 10px;
+  padding: 14px;
+  margin: 0 0 14px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.precio h2 {
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+
+.precio-valor {
+  color: var(--verde-oscuro);
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.precio-nota {
+  margin-top: 4px;
+  color: var(--texto-secundario);
+  font-size: 11px;
+}
