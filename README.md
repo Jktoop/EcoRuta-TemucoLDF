@@ -38,10 +38,26 @@ npm run dev
 ## Estado del proyecto
  
 - Sprint actual: Sprint 3
-- Última actualización: (21/11/2026)
+- Última actualización: (03/12/2026)
 ## Tablero Kanban
  
 Enlace al tablero: https://trello.com/invite/b/6a7dd5eb5157718e082ae58c/ATTIec679906585416939236bb106afd3aa663364091/ecoruta-temuco-ldf
+
+## Estructura de carpetas
+
+```
+EcoRuta-TemucoLDF/
+  css/          hojas de estilo del sitio estático
+  js/           scripts del sitio estático
+  img/          imágenes (img/rutas/)
+  pages/        catalogo.html, detalle.html, contacto.html
+  app/          código fuente de la aplicación React + Vite
+  aplicacion/   versión compilada y publicada de la aplicación
+  index.html
+  README.md
+```
+
+**Convención de nombres:** minúsculas, guiones y sin tildes. Excepciones: los componentes de React en `app/src/` usan PascalCase y los archivos de `aplicacion/assets/` los genera Vite.
  
 ## Enlace de despliegue
  
@@ -60,12 +76,13 @@ Si el contrato cambia, se cambia primero aquí y después en el código.
 | Recurso | La interfaz lo… | Vistas que lo usan | Para qué le sirve al usuario |
 |---|---|---|---|
 | `rutas` | solo lee | Inicio, Catalogo, DetalleRuta | Elegir una ruta |
-| `emprendimientos` | solo lee | Inicio (sección informativa) | Encontrar negocios locales para visitar |
+| `emprendimientos` | lee y crea | Inicio (lee), PublicarEmprendimiento (crea) | Encontrar negocios locales y, si es PYME, promocionar el suyo |
 | `resenas` | lee, crea y borra | DetalleRuta | Leer experiencias de otros |
  
 Decisiones del equipo:
  
-- Emprendimientos: basta con Inicio, que es una sección informativa. No tienen página propia ni llevan `rutaId`.
+- Emprendimientos: se leen en Inicio y se publican desde la página `/negocios/nuevo` (PublicarEmprendimiento). No tienen página de detalle ni llevan `rutaId`. Igual que las reseñas, no hay cuentas: cualquier persona puede publicar.
+- Precios y transporte son valores referenciales (CLP por persona). Hay que confirmarlos antes de salir.
 - Reseñas: cualquier visitante puede borrar una reseña desde DetalleRuta. Es aceptable en este curso porque no hay backend ni sesiones.
 ### Modelo de datos
  
@@ -84,11 +101,19 @@ interface Ruta {
   distanciaKm?: number;    // opcional, mayor que 0
   dificultad?: "baja" | "media" | "alta";  // opcional
   accesible?: boolean;     // opcional
+  duracionHoras?: number;  // opcional, duración estimada en horas (1.5 = 1 h 30 min)
+  precioClp?: number;      // opcional, 0 significa gratis
+  transporte?: Transporte[]; // opcional, cómo llegar
+}
+
+interface Transporte {
+  medio: "bus" | "colectivo" | "auto" | "bicicleta" | "a pie";
+  detalle: string;         // una o dos frases
 }
 ```
  
 ```json
-{ "id": 1, "nombre": "Parque Nacional Conguillío", "categoria": "trekking", "imagen": "img/rutas/parqueconguillio.jpg", "alt": "Paisaje del Parque Nacional Conguillío", "descripcion": "Recorre bosques de araucarias milenarias, lagunas y senderos con vistas al volcán Llaima.", "distanciaKm": 12, "dificultad": "media", "accesible": false }
+{ "id": 1, "nombre": "Parque Nacional Conguillío", "categoria": "trekking", "imagen": "img/rutas/parqueconguillio.jpg", "alt": "Paisaje del Parque Nacional Conguillío", "descripcion": "Recorre bosques de araucarias milenarias, lagunas y senderos con vistas al volcán Llaima.", "distanciaKm": 12, "dificultad": "media", "accesible": false, "duracionHoras": 5, "precioClp": 5000, "transporte": [{ "medio": "bus", "detalle": "Bus desde el terminal de Temuco hasta Curacautín o Melipeuco." }, { "medio": "auto", "detalle": "Aprox. 2 horas desde Temuco." }] }
 ```
  
 **`emprendimientos`**
@@ -136,6 +161,7 @@ interface Resena {
 | `POST` | `/resenas` | `{ rutaId, autor, calificacion, comentario, fecha }` | la reseña creada, con su `id` | 201 | DetalleRuta |
 | `DELETE` | `/resenas/:id` | nada | `{}` (objeto vacío); la reseña queda eliminada | 200 | DetalleRuta |
 | `GET` | `/emprendimientos` | nada | arreglo de emprendimientos | 200 | Inicio |
+| `POST` | `/emprendimientos` | `{ nombre, tipo, descripcion, icono, ubicacion?, contacto? }` | el emprendimiento creado, con su `id` | 201 | PublicarEmprendimiento |
  
 La búsqueda y los filtros del Catálogo se hacen en el frontend con `useState`, sobre la lista completa.
  
