@@ -1,0 +1,33 @@
+/* Enlace para saltar al contenido: solo se ve cuando recibe el foco con el teclado */
+.saltar-contenido {
+  position: absolute;
+  top: -60px;
+  left: 8px;
+  z-index: 100;
+  padding: 10px 14px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--verde);
+  color: #fff;
+  font-weight: 700;
+}
+
+.saltar-contenido:focus {
+  top: 8px;
+}
+
+/* main recibe el foco por programación, no necesita borde */
+main:focus {
+  outline: none;
+}
+
+/* Respeta a quienes pidieron menos movimiento en su sistema */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
