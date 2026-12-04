@@ -62,6 +62,8 @@ EcoRuta-TemucoLDF/
 ## Enlace de despliegue
  
 https://jktoop.github.io/EcoRuta-TemucoLDF/
+
+https://jktoop.github.io/EcoRuta-TemucoLDF/aplicacion/ (versión publicada)
  
 ## API propia
  
