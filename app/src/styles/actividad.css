@@ -1,0 +1,49 @@
+.actividad {
+  background: var(--superficie);
+  border: 1px solid var(--borde);
+  border-left: 4px solid var(--dorado);
+  border-radius: 10px;
+  padding: 14px;
+  margin: 0 0 14px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.actividad h2 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.actividad-datos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 8px;
+}
+
+.actividad-dato {
+  min-width: 0;
+  padding: 9px 10px;
+  border-radius: 9px;
+  background: var(--tag-fondo);
+}
+
+.actividad-dato dt {
+  color: var(--texto-secundario);
+  font-size: 11px;
+}
+
+.actividad-dato dd {
+  margin-top: 2px;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.actividad-dificultad {
+  text-transform: capitalize;
+}
+
+.actividad-ayuda {
+  margin-top: 10px;
+  color: var(--texto-secundario);
+  font-size: 12px;
+}

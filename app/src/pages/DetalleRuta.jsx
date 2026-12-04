@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { useParams, Link } from "react-router";
 import Resenas from "../components/Resenas.jsx";
+import DatosActividad from "../components/DatosActividad.jsx";
 import TransporteRuta from "../components/TransporteRuta.jsx";
 import { API_URL } from "../api.js";
 
@@ -69,6 +70,7 @@ export default function DetalleRuta() {
         <div className="tags"><span>La Araucanía</span><span>Turismo sostenible</span></div>
         <p><Link to="/rutas">← Volver al catálogo</Link></p>
       </article>
+      <DatosActividad ruta={ruta} />
       <TransporteRuta transporte={ruta.transporte} />
       <Resenas rutaId={ruta.id} />
     </>

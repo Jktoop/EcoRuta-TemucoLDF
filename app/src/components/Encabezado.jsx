@@ -4,13 +4,16 @@ const enlaces = [
   { texto: "Inicio", ruta: "/" },
   { texto: "Catálogo", ruta: "/rutas" },
   { texto: "Contacto", ruta: "/contacto" },
+  { texto: "Publica tu negocio", ruta: "/negocios/nuevo" },
 ];
 
 export default function Encabezado() {
   return (
     <header className="barra">
       <Link className="marca" to="/" aria-label="EcoRuta, inicio">
-        <span className="logo">🌳</span>
+        <span className="logo" aria-hidden="true">
+          🌳
+        </span>
         <span>
           <strong>EcoRuta</strong>
           <small>TEMUCO · CL</small>
@@ -43,7 +46,7 @@ export default function Encabezado() {
           <span className="texto-cambiar-claro">Tema claro</span>
         </label>
 
-        <span className="puntos">
+        <span className="puntos" aria-hidden="true">
           <i className="p1" />
           <i className="p2" />
           <i className="p3" />
@@ -51,28 +54,30 @@ export default function Encabezado() {
 
         <details className="language-dropdown">
           <summary className="dropdown-toggle" aria-label="Cambiar idioma">
-            <span>🇨🇱</span>
+            <span aria-hidden="true">🇨🇱</span>
             <span>CL ES</span>
-            <span className="arrow">▼</span>
+            <span className="arrow" aria-hidden="true">
+              ▼
+            </span>
           </summary>
-          <ul className="dropdown-menu" role="menu">
+          <ul className="dropdown-menu">
             <li>
               <button
                 className="dropdown-item active"
-                role="menuitem"
                 type="button"
+                aria-current="true"
               >
-                🇨🇱 Español (CL)
+                <span aria-hidden="true">🇨🇱</span> Español (CL)
               </button>
             </li>
             <li>
-              <button className="dropdown-item" role="menuitem" type="button">
-                🇬🇧 English (UK)
+              <button className="dropdown-item" type="button" lang="en">
+                <span aria-hidden="true">🇬🇧</span> English (UK)
               </button>
             </li>
             <li>
-              <button className="dropdown-item" role="menuitem" type="button">
-                🇧🇷 Português (BR)
+              <button className="dropdown-item" type="button" lang="pt">
+                <span aria-hidden="true">🇧🇷</span> Português (BR)
               </button>
             </li>
           </ul>

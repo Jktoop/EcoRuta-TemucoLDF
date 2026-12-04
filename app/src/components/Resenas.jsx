@@ -68,7 +68,11 @@ export default function Resenas({ rutaId }) {
           <li key={resena.id} className="resena">
             <p>
               <strong>{resena.autor}</strong>{" "}
-              <span className="estrellas" aria-label={`${resena.calificacion} de 5`}>
+              <span
+                className="estrellas"
+                role="img"
+                aria-label={`${resena.calificacion} de 5 estrellas`}
+              >
                 {"★".repeat(resena.calificacion)}
                 {"☆".repeat(5 - resena.calificacion)}
               </span>
