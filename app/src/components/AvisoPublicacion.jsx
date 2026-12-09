@@ -5,10 +5,10 @@ export default function AvisoPublicacion() {
 
   return (
     <p className="aviso-publicacion" role="note">
-      Estás viendo la versión publicada. Las rutas, los emprendimientos y las
-      reseñas vienen de la API propia, que funciona en local y se muestra en el
-      Demo Day. La calidad del aire de Open-Meteo (API externa) sí está en
-      vivo.
+      ¡Hola! Estás en la vista previa de EcoRuta Temuco. Ya puedes revisar el
+      clima y la calidad del aire en tiempo real; por ahora, el catálogo de
+      rutas, negocios locales y reseñas está disponible solo en la versión
+      completa y pronto se habilitará aquí.
     </p>
   );
 }
